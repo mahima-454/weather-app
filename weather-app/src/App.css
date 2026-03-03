@@ -1,0 +1,107 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #74ebd5, #acb6e5);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.app {
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+  text-align: center;
+  width: 400px;
+}
+
+h1 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.search-box {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+input {
+  flex: 1;
+  padding: 10px;
+  border: 2px solid #ddd;
+  border-radius: 10px;
+  font-size: 16px;
+  outline: none;
+}
+
+input:focus {
+  border-color: #74ebd5;
+}
+
+button {
+  padding: 10px 20px;
+  background: linear-gradient(135deg, #74ebd5, #acb6e5);
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  color: white;
+  font-weight: bold;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+.weather-card {
+  background: #f9f9f9;
+  padding: 20px;
+  border-radius: 15px;
+  margin-top: 20px;
+}
+
+.weather-card h2 {
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.weather-card p {
+  margin: 8px 0;
+  font-size: 16px;
+  color: #555;
+}
+
+.error {
+  color: red;
+  margin-top: 10px;
+}
+.location-btn {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  background: linear-gradient(135deg, #f7971e, #ffd200);
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  color: white;
+  font-weight: bold;
+}
+
+.location-btn:hover {
+  opacity: 0.9;
+}
+
+.loading {
+  color: #888;
+  margin-top: 10px;
+  font-size: 16px;
+}
